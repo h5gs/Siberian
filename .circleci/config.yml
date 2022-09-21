@@ -2,6 +2,10 @@
 # See: https://circleci.com/docs/2.0/configuration-reference
 version: 2.1
 
+orbs:
+  fastlane: ngs/fastlane@0.0.4
+  
+
 # Define a job to be invoked later in a workflow.
 # See: https://circleci.com/docs/2.0/configuration-reference/#jobs
 jobs:
@@ -24,3 +28,5 @@ workflows:
   say-hello-workflow:
     jobs:
       - say-hello
+      - fastlane/lane:
+            command: build 
