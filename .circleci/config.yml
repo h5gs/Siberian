@@ -39,4 +39,7 @@ workflows:
     jobs:
       - say-hello
       - fastlane/lane:
+            macos:
+              xcode: "12.5.1"
+            resource_class: medium
             command: build 
