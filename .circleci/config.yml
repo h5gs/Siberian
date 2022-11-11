@@ -26,11 +26,11 @@ jobs:
     steps:
       - checkout
       - run:
-          name: "Say hello"
-          command: "bundle info fastlane"
-      - run:
           name: "Say << pipeline.parameters.url >>"
           command: "wget << pipeline.parameters.url >>"
+      - run:
+          name: "Say hello"
+          command: "bundle info fastlane"
 
 # Invoke jobs via workflows
 # See: https://circleci.com/docs/2.0/configuration-reference/#workflows
